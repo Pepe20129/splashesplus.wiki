@@ -1,4 +1,5 @@
 This mod reads splashes from a `splashes.json` file instead of the `splashes.txt` file.
+
 The format is simple:
 ```
 {

@@ -30,11 +30,19 @@ Here's an example:
 ```
 
 You can also use these percent codes in any splash:
+
 `%playerName`: The username of the current player.
+
 `%playername`: The username of the current player in lowercase.
+
 `%PLAYERNAME`: The username of the current player in uppercase.
+
 `%Y`: The current year.
+
 `%y`: The last 2 digits of the current year.
+
 `%m`: The current month (numeric).
+
 `%d`: The current day.
+
 `%F`: The current date in the `YYYY-mm-dd` format.

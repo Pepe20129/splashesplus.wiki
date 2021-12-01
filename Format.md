@@ -8,9 +8,15 @@ The format is simple:
         "Regular splashes",
         "in a string array"
     ],
-    "time_splashes": {
-    "<time regex>": "splash"
-    }
+    "conditional_splashes": [
+        {
+            "time": "<time regex>",
+            "chance": <chance (0-1)>,
+            "username": "<username regex>",
+            "minecraft_version": "<version regex>",
+            "splash": "<splash>
+        }
+    ]
 }
 ```
 
@@ -24,9 +30,14 @@ Here's an example:
         "100% pure!",
         "May contain nuts!"
     ],
-    "time_splashes": {
-        "202.-..-.3 0[0-9]:..:..": "this splash only appears if the year begins with \"202\", the day ends with \"3\" and it's between midnight and 10"
-    }
+    "conditional_splashes": [
+        {
+            "time": "202.-..-.. ..:..:..",
+            "chance": 0.5,
+            "minecraft_version": "1\.1.",
+            "splash": "this splash only appears half the time, regardless of your username, if the year begins with \"202\" and you're playing in a mc version that starts with 1.1"
+        }
+    ]
 }
 ```
 
@@ -37,6 +48,24 @@ You can also use these percent codes in any splash:
 `%playername`: The username of the current player in lowercase.
 
 `%PLAYERNAME`: The username of the current player in uppercase.
+
+`%minecraftVersion`: The Minecraft version being used.
+
+`%s`: The seconds that have passed since 1970-01-01 00:00:00 GMT (unix time)
+
+`%C`: The first 2 digits of the current year.
+
+`%H`: The current hour.
+
+`%M`: The current minute.
+
+`%S`: The current second.
+
+`%T`: The current time in the `HH:MM:SS` format.
+
+`%R`: The current time in the `HH:MM` format.
+
+`%W`: The current week of the year.
 
 `%Y`: The current year.
 
